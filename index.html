@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IamSMART - Where Your Investments Thrive</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">IamSMART</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#features" class="nav-link" data-section="features">Features</a></li>
+                <li><a href="#unique" class="nav-link" data-section="unique">Why Us</a></li>
+                <li><a href="#how-to-use" class="nav-link" data-section="how-to-use">How to Use</a></li>
+                <li><a href="#faq" class="nav-link" data-section="faq">FAQ</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="main-container">
+        <!-- Hero Section -->
+        <section id="home" class="section hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Welcome to</span>
+                        <span class="title-main">IamSMART</span>
+                    </h1>
+                    <p class="hero-subtitle">Where Your Investments Thrive!</p>
+                    <p class="hero-description">
+                        At IamSMART, we believe in empowering our investors to achieve their financial goals 
+                        through smart and strategic investment opportunities. With a proven track record of 
+                        delivering consistent returns, we have built a community of savvy investors who trust 
+                        us to grow their wealth month after month.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" class="store-btn app-store-btn hero-store-btn">
+                            <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                            </svg>
+                            <div class="store-text">
+                                <span class="store-label">Coming</span>
+                                <span class="store-name">Available Soon</span>
+                            </div>
+                        </a>
+                        <a href="#" class="store-btn play-store-btn hero-store-btn">
+                            <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
+                            </svg>
+                            <div class="store-text">
+                                <span class="store-label">Get it on</span>
+                                <span class="store-name">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="investment-animation">
+                        <!-- Animated Chart -->
+                        <div class="chart-container">
+                            <svg class="investment-chart" viewBox="0 0 300 200">
+                                <defs>
+                                    <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#667eea;stop-opacity:0.8" />
+                                        <stop offset="100%" style="stop-color:#764ba2;stop-opacity:0.3" />
+                                    </linearGradient>
+                                </defs>
+                                <polyline class="chart-line" points="20,160 60,140 100,120 140,100 180,80 220,60 260,40" fill="none" stroke="#fff" stroke-width="3"/>
+                                <polyline class="chart-area" points="20,160 60,140 100,120 140,100 180,80 220,60 260,40 260,200 20,200" fill="url(#chartGradient)"/>
+                                <circle class="chart-point" cx="260" cy="40" r="6" fill="#fff"/>
+                            </svg>
+                        </div>
+                        
+                        <!-- Floating Money Symbols -->
+                        <div class="money-symbols">
+                            <div class="money-coin coin-1">💰</div>
+                            <div class="money-coin coin-2">₹</div>
+                            <div class="money-coin coin-3">💸</div>
+                            <div class="money-coin coin-4">💳</div>
+                            <div class="money-coin coin-5">💎</div>
+                        </div>
+                        
+                        <!-- Growth Indicator -->
+                        <div class="growth-indicator">
+                            <div class="growth-arrow">📈</div>
+                            <div class="growth-text">
+                                <span class="growth-percent">+88.6%</span>
+                                <span class="growth-label">Growth per Annum</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Animated Circles -->
+                        <div class="investment-circles">
+                            <div class="circle circle-1"></div>
+                            <div class="circle circle-2"></div>
+                            <div class="circle circle-3"></div>
+                        </div>
+                        
+                        <!-- Percentage Badges -->
+                        <div class="percentage-badges">
+                            <div class="badge-item badge-1">
+                                <span class="badge-number">850+</span>
+                                <span class="badge-label">Investors</span>
+                            </div>
+                            <div class="badge-item badge-2">
+                                <span class="badge-number">Upto 5.5%</span>
+                                <span class="badge-label">returns per month</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow"></div>
+            </div>
+            <!-- Hero Section Divider -->
+            <div class="hero-divider">
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,120 L48,105 C96,90 192,60 288,50 C384,40 480,50 576,55 C672,60 768,60 864,50 C960,40 1056,20 1152,15 C1248,10 1344,20 1392,25 L1440,30 L1440,120 L0,120 Z" fill="currentColor" stroke="none"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="section-container">
+                <h2 class="section-title">About Us</h2>
+                <div class="about-content">
+                    <p class="about-intro">
+                        IamSMART is a next-generation financial application designed to help users grow their digital capital 
+                        through secure, transparent, and performance-based earnings. The platform enables direct 
+                        investments, offering <strong>up to 5.5% monthly returns</strong>.
+                    </p>
+                    <p class="about-intro">
+                        Our mission is to make wealth creation simple, accessible, and intelligent. With real-time 
+                        dashboards, instant wallet access, and AI-driven analytics, users can monitor their portfolio growth 
+                        anytime, anywhere.
+                    </p>
+                    <p class="about-intro">
+                        IamSMART also rewards community participation through its referral system — users earn <strong>10% of 
+                        their referrals' daily income</strong>, creating an ecosystem of collective growth and consistent rewards.
+                    </p>
+                    <p class="about-intro">
+                        Every transaction is protected with enterprise-level security, ensuring trust and transparency at 
+                        every step. Whether you're an individual investor or a financial enthusiast exploring smart earning 
+                        opportunities, IamSMART provides a seamless, secure, and rewarding experience designed for the 
+                        future of finance.
+                    </p>
+                    <p class="about-intro">
+                        We combine transparency, automation, and strong security to create a safe and rewarding 
+                        experience for everyone who believes in intelligent investing.
+                    </p>
+                </div>
+                
+                <div class="vision-mission-split">
+                    <div class="vision-box">
+                        <div class="vm-number">01</div>
+                        <h3 class="vm-title">Vision</h3>
+                        <p class="vm-content">
+                            To become the world's most trusted digital investment ecosystem that blends technology, 
+                            intelligence, and integrity.
+                        </p>
+                        <p class="vm-detail">
+                            IamSMART envisions a future where financial growth is not limited by complexity or geography. 
+                            We aim to redefine how people earn and grow wealth — transforming traditional investing into 
+                            an intelligent, automated experience built on trust, innovation, and global accessibility.
+                        </p>
+                    </div>
+                    <div class="mission-box">
+                        <div class="vm-number">02</div>
+                        <h3 class="vm-title">Mission</h3>
+                        <p class="vm-content">
+                            To simplify and empower digital wealth creation through intelligence, transparency, and automation.
+                        </p>
+                        <p class="vm-detail">
+                            IamSMART's mission is to help individuals and investors grow their digital assets securely by 
+                            combining smart technology, expert systems, and transparent financial structures. We strive to 
+                            make financial growth accessible, data-driven, and effortless — where every user, regardless of 
+                            experience, can make smarter investment decisions confidently.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="brand-story">
+                    <h3 class="brand-story-title">Brand Story</h3>
+                    <p class="brand-story-content">
+                        IamSMART was born from a simple idea — that financial growth should be intelligent, transparent, 
+                        and within everyone's reach.
+                    </p>
+                    <p class="brand-story-content">
+                        Founded under the innovation umbrella of Visu Technologies Pvt. Ltd., IamSMART represents a new 
+                        era in digital wealth management.
+                    </p>
+                    <p class="brand-story-content">
+                        It began as a concept to simplify digital investing through intelligent automation but soon evolved 
+                        into a comprehensive financial ecosystem — integrating AI-powered tracking, smart wallet 
+                        management, and performance-based growth systems.
+                    </p>
+                    <p class="brand-story-content">
+                        Built with 16+ years of industry expertise and powered by ethical innovation, IamSMART is not just 
+                        an app, it's a movement to democratize smart investing and inspire financial independence across 
+                        generations.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="section features-section">
+            <div class="section-container">
+                <h2 class="section-title">IamSMART – Investment Highlights</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">16+ Years of Expert Experience</h3>
+                        <p class="feature-description">
+                            Our financial and investment strategies are managed by professionals with over 16 years of expertise in digital finance, analytics, and portfolio growth.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">850+ Active Investors</h3>
+                        <p class="feature-description">
+                            A fast-growing investor community built on trust, transparency, and consistent results across all investment categories.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                <line x1="3" y1="10" x2="21" y2="10"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Operational Since February 2023</h3>
+                        <p class="feature-description">
+                            IamSMART launched in February 2023, empowering users with intelligent financial tools for smarter investment tracking and performance automation.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Attractive Returns & Rewards</h3>
+                        <p class="feature-description">
+                            Earn up to 5.5% monthly returns, with an additional 10% referral reward from your referred users' monthly income — a perfect blend of growth and passive earning.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What Makes IamSMART Unique Section -->
+        <section id="unique" class="section unique-section">
+            <div class="section-container">
+                <h2 class="section-title">What Makes IamSMART Unique</h2>
+                <div class="unique-features-grid">
+                    <div class="unique-feature-card">
+                        <div class="unique-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                            </svg>
+                        </div>
+                        <div class="unique-content">
+                            <h3 class="unique-title">Performance-Based Returns</h3>
+                            <p class="unique-description">
+                                Earn up to 5.5% monthly, with transparent, algorithm-driven cycles — not speculation.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="unique-feature-card">
+                        <div class="unique-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <rect x="3" y="11" width="18" height="11" rx="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                        </div>
+                        <div class="unique-content">
+                            <h3 class="unique-title">Enterprise-Grade Security</h3>
+                            <p class="unique-description">
+                                Multi-layer encryption and system audits ensure user data and assets are always protected.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="unique-feature-card">
+                        <div class="unique-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                        </div>
+                        <div class="unique-content">
+                            <h3 class="unique-title">Global Accessibility</h3>
+                            <p class="unique-description">
+                                Designed for universal investors — simple, intuitive, and available 24/7.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="unique-feature-card">
+                        <div class="unique-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <div class="unique-content">
+                            <h3 class="unique-title">Community Growth Model</h3>
+                            <p class="unique-description">
+                                Earn 10% reward bonuses from your network's earnings — fostering shared growth and long-term engagement.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="unique-feature-card">
+                        <div class="unique-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 20h9"/>
+                                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                            </svg>
+                        </div>
+                        <div class="unique-content">
+                            <h3 class="unique-title">AI-Powered Insights</h3>
+                            <p class="unique-description">
+                                Real-time dashboards, analytics, and portfolio tracking for complete financial clarity.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="unique-feature-card">
+                        <div class="unique-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M9 12l2 2 4-4"/>
+                                <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3z"/>
+                                <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3z"/>
+                                <path d="M12 21c0-1-1-3-3-3s-3 2-3 3 1 3 3 3 3-2 3-3z"/>
+                                <path d="M12 3c0 1-1 3-3 3s-3-2-3-3 1-3 3-3 3 2 3 3z"/>
+                            </svg>
+                        </div>
+                        <div class="unique-content">
+                            <h3 class="unique-title">Integrity-Driven Design</h3>
+                            <p class="unique-description">
+                                Every process — from deposits to withdrawals — is transparent, traceable, and user-first.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Use Section -->
+        <section id="how-to-use" class="section how-to-use-section">
+            <div class="section-container">
+                <h2 class="section-title">How to Use</h2>
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <video class="how-to-use-video" controls playsinline muted>
+                            <source src="assets/howToUse.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="section faq-section">
+            <div class="section-container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">What is IamSMART?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">IamSMART is a digital automation and earning platform developed by Visu Technologies Pvt. Ltd. It helps users grow their digital funds through secure, technology-driven systems that offer transparency, flexibility, and consistent results.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">How does IamSMART work?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">IamSMART operates through automated smart cycles that manage your investments, calculate returns, and process payouts — all without manual intervention. Once you deposit funds, the system tracks performance in real time and credits returns automatically to your account.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">Is IamSMART legal and registered?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">Yes. IamSMART is a digital initiative of Visu Technologies Pvt. Ltd., a legally registered Indian company. All operations comply with applicable Indian IT and digital business laws.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">Who can use IamSMART?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">Any Indian resident aged 18 years or above can register and use IamSMART. You just need an active email address, a verified mobile number, and a valid payment method.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">How do I register?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">Visit www.iamsmart.in, click on Register / Sign Up, enter your details and create a secure password, verify your account using OTP or email confirmation, then start investing securely and effortlessly.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">What are the available investment options?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">IamSMART provides flexible digital investment options designed for consistent and transparent growth. You can start investing anytime, and returns are generated automatically based on real-time system performance. Every transaction is secure, instant, and fully automated.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">Are returns guaranteed?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">Returns are system-driven and depend on active performance cycles. While the platform maintains high reliability, exact percentages may vary. IamSMART focuses on stability, automation, and user transparency rather than fixed-return promises.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">How do I withdraw my earnings?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">You can initiate a withdrawal request anytime from your IamSMART dashboard. Withdrawals are verified and processed automatically through secure payment gateways.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">What payment methods are supported?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">IamSMART supports trusted and verified payment options including: UPI (PhonePe, Google Pay, Paytm), Bank Transfers, and Verified Wallet Systems.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">What if my transaction fails?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">Wait for up to 60 minutes for automatic system synchronization. If still pending, email support@iamsmart.in with payment details. Our team will verify and resolve the issue promptly.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">How secure is IamSMART?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">IamSMART uses bank-grade encryption, two-factor authentication, and real-time fraud monitoring to safeguard your data and funds. All transactions are routed through verified gateways only.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">How can I contact support?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">support@iamsmart.in<br>Support Hours: Monday to Saturday, 10:00 AM – 7:00 PM (IST)</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">Can I refer others?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">Yes! IamSMART includes a referral system that rewards users for inviting others to join. You can share your referral link and earn additional bonuses automatically.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">Where can I find legal policies?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">You can access all IamSMART legal and compliance documents here: Privacy Policy, Terms & Conditions, Refund Policy, and Risk Disclaimer.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-header">
+                            <h3 class="faq-question">Who owns IamSMART?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer-wrapper">
+                            <p class="faq-answer">IamSMART is a product of Visu Technologies Pvt. Ltd., headquartered in Hyderabad, Telangana, India. Our vision is to make digital automation secure, transparent, and beneficial for everyone.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section id="community" class="section community-section">
+            <div class="section-container">
+                <div class="community-content">
+                    <h2 class="section-title">Join Our Community Today!</h2>
+                    <p class="community-description">
+                        Ready to take control of your financial future? Ready to seize control of your financial destiny? 
+                        Join the thriving community of investors who are already reaping the rewards with IamSMART. 
+                        Sign up now to embark on your journey to financial success and witness your wealth flourish 
+                        month after month.
+                    </p>
+                    <div class="cta-container">
+                        <a href="#contact" class="btn btn-primary btn-large">Start Investing Today</a>
+                        <p class="cta-subtext">
+                            Don't miss out on the opportunity to secure your financial future. 
+                            Take the first step towards securing your financial future.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-container">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="contact-info-centered">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:info@iamsmart.in">info@iamsmart.in</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Working Days</h3>
+                            <p>Mon-Fri 9.00 AM to 9.00 PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="download-app">
+                    <h3>Download Our App</h3>
+                    <div class="app-buttons">
+                        <a href="#" class="store-btn app-store-btn">
+                            <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                            </svg>
+                            <div class="store-text">
+                                <span class="store-label">Coming</span>
+                                <span class="store-name">Available Soon</span>
+                            </div>
+                        </a>
+                        <a href="#" class="store-btn play-store-btn">
+                            <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
+                            </svg>
+                            <div class="store-text">
+                                <span class="store-label">Get it on</span>
+                                <span class="store-name">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2024 Powered by Visu Technologies Private Limited</p>
+                <div class="footer-links">
+                    <a href="privacy_policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms & Conditions</a>
+                    <a href="risk_disclaimer.html">Risk Disclaimer</a>
+                    <a href="refund_policy.html">Refund Policy</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <span class="toast-message"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
