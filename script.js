@@ -406,8 +406,8 @@ const enhanceStoreButtons = () => {
             // Add click animation
             this.style.transform = 'scale(0.95)';
             
-            // Download APK file from assets folder
-            const apkUrl = 'assets/IamSMART_2.0.5.apk';
+            // Download APK file from S3
+            const apkUrl = 'https://iamsmart-apk-download.s3.amazonaws.com/IamSMART_2.0.5.apk';
             const link = document.createElement('a');
             link.href = apkUrl;
             link.download = 'IamSMART_2.0.5.apk';
