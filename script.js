@@ -407,7 +407,7 @@ const enhanceStoreButtons = () => {
             this.style.transform = 'scale(0.95)';
             
             // Download APK file from S3
-            const apkUrl = 'https://iamsmart-apk-download.s3.amazonaws.com/IamSMART_2.0.5.apk';
+            const apkUrl = 'https://iamsmart-assets.s3.ap-south-1.amazonaws.com/IamSMART_2.0.5.apk';
             const link = document.createElement('a');
             link.href = apkUrl;
             link.download = 'IamSMART_2.0.5.apk';
