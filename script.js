@@ -409,8 +409,8 @@ const enhanceStoreButtons = () => {
             // Download latest APK from server (API streams file from S3; no auth)
             const apiBase = typeof window.IAMSMART_API_BASE === 'string'
                 ? window.IAMSMART_API_BASE.replace(/\/$/, '')
-                // : 'https://api.iamsmart.in';
-                : 'https://testapi.iamsmart.in';
+                : 'https://api.iamsmart.in';
+                // : 'https://testapi.iamsmart.in';
             const apkDownloadUrl = apiBase + '/api/public/latest-apk';
             const link = document.createElement('a');
             link.href = apkDownloadUrl;
