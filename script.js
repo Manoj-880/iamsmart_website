@@ -406,16 +406,19 @@ const enhanceStoreButtons = () => {
             // Add click animation
             this.style.transform = 'scale(0.95)';
             
-            // Download APK file from S3
-            const apkUrl = 'https://iamsmart-assets.s3.ap-south-1.amazonaws.com/IamSMART_2.0.5.apk';
+            // Download latest APK from server (API streams file from S3; no auth)
+            const apiBase = typeof window.IAMSMART_API_BASE === 'string'
+                ? window.IAMSMART_API_BASE.replace(/\/$/, '')
+                // : 'https://api.iamsmart.in';
+                : 'https://testapi.iamsmart.in';
+            const apkDownloadUrl = apiBase + '/api/public/latest-apk';
             const link = document.createElement('a');
-            link.href = apkUrl;
-            link.download = 'IamSMART_2.0.5.apk';
+            link.href = apkDownloadUrl;
+            link.setAttribute('download', 'IamSMART.apk');
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
             
-            // Show success message
             showToast('Download started!');
             
             setTimeout(() => {
